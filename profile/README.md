@@ -23,7 +23,7 @@ Want a complete working environment with AI agents? See [IWE](https://github.com
 
 ## Who makes it
 
-Aisystant is built by a team together with a community of engineer-managers that has been growing since 2015. Much of the source material is written in Russian; the English editions here are translated from it.
+Aisystant is built by a team together with a community of engineer-managers that has been growing since 2015.
 
 [Website](https://aisystant.com/) · [About](https://aisystant.com/about) · [Support](https://aisystant.com/support)
 
